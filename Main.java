@@ -58,7 +58,20 @@ public class Main {
                     }
                     break;
                 case 3:
-                    System.out.println("Rechercher (pas encore implémenté)");
+                    System.out.print("Entrer ID à rechercher : ");
+                    int idRecherche = sc.nextInt();
+                    boolean trouve = false;
+                    for (Etudiant et : liste) {
+                        if (et.id == idRecherche) {
+                            System.out.println("Etudiant trouve :");
+                            et.afficher();
+                            trouve = true;
+                            break;
+                        }
+                    }
+                    if (!trouve) {
+                        System.out.println("Etudiant non trouve.");
+                    }
                     break;
                 case 4:
                     System.out.println("Supprimer (pas encore implémenté)");
