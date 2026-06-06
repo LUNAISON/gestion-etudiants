@@ -48,7 +48,14 @@ public class Main {
                     System.out.println("Étudiant ajouté !");
                     break;
                 case 2:
-                    System.out.println("Afficher (pas encore implémenté)");
+                    if (liste.isEmpty()) {
+                        System.out.println("Aucun étudiant.");
+                    } else {
+                        System.out.println("Liste des étudiants :");
+                        for (Etudiant et : liste) {
+                            et.afficher();
+                        }
+                    }
                     break;
                 case 3:
                     System.out.println("Rechercher (pas encore implémenté)");
