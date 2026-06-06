@@ -1,6 +1,23 @@
 import java.util.Scanner;
 
 public class Main {
+    
+    static class Etudiant {
+        int id;
+        String nom;
+        int age;
+
+        public Etudiant(int id, String nom, int age) {
+            this.id = id;
+            this.nom = nom;
+            this.age = age;
+        }
+
+        public void afficher() {
+            System.out.println("ID: " + id + ", Nom: " + nom + ", Age: " + age);
+        }
+    }
+    
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int choix;
