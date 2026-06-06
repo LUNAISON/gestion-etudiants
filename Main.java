@@ -35,12 +35,32 @@ public class Main {
             choix = sc.nextInt();
             
             switch (choix) {
-                case 1: System.out.println("Ajouter (pas encore implémenté)"); break;
-                case 2: System.out.println("Afficher (pas encore implémenté)"); break;
-                case 3: System.out.println("Rechercher (pas encore implémenté)"); break;
-                case 4: System.out.println("Supprimer (pas encore implémenté)"); break;
-                case 0: System.out.println("Au revoir !"); break;
-                default: System.out.println("Choix invalide !");
+                case 1:
+                    System.out.print("ID : ");
+                    int id = sc.nextInt();
+                    sc.nextLine();
+                    System.out.print("Nom : ");
+                    String nom = sc.nextLine();
+                    System.out.print("Age : ");
+                    int age = sc.nextInt();
+                    Etudiant e = new Etudiant(id, nom, age);
+                    liste.add(e);
+                    System.out.println("Étudiant ajouté !");
+                    break;
+                case 2:
+                    System.out.println("Afficher (pas encore implémenté)");
+                    break;
+                case 3:
+                    System.out.println("Rechercher (pas encore implémenté)");
+                    break;
+                case 4:
+                    System.out.println("Supprimer (pas encore implémenté)");
+                    break;
+                case 0:
+                    System.out.println("Au revoir !");
+                    break;
+                default:
+                    System.out.println("Choix invalide !");
             }
         } while (choix != 0);
         
