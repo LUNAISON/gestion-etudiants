@@ -74,7 +74,20 @@ public class Main {
                     }
                     break;
                 case 4:
-                    System.out.println("Supprimer (pas encore implémenté)");
+                    System.out.print("Entrer ID à supprimer : ");
+                    int idSup = sc.nextInt();
+                    boolean supprime = false;
+                    for (Etudiant et : liste) {
+                        if (et.id == idSup) {
+                            liste.remove(et);
+                            System.out.println("Etudiant supprimé !");
+                            supprime = true;
+                            break;
+                        }
+                    }
+                    if (!supprime) {
+                        System.out.println("Etudiant non trouve.");
+                    }
                     break;
                 case 0:
                     System.out.println("Au revoir !");
