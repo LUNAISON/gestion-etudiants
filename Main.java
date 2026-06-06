@@ -30,6 +30,7 @@ public class Main {
             System.out.println("2. Afficher");
             System.out.println("3. Rechercher");
             System.out.println("4. Supprimer");
+            System.out.println("5. Modifier un étudiant");
             System.out.println("0. Quitter");
             System.out.print("Votre choix : ");
             choix = sc.nextInt();
@@ -88,6 +89,9 @@ public class Main {
                     if (!supprime) {
                         System.out.println("Etudiant non trouve.");
                     }
+                    break;
+                case 5:
+                    System.out.println("Modifier (pas encore implémenté)");
                     break;
                 case 0:
                     System.out.println("Au revoir !");
