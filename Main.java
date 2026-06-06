@@ -91,7 +91,26 @@ public class Main {
                     }
                     break;
                 case 5:
-                    System.out.println("Modifier (pas encore implémenté)");
+                    System.out.print("ID à modifier : ");
+                    int idModif = sc.nextInt();
+                    sc.nextLine();
+                    boolean modifie = false;
+                    for (Etudiant et : liste) {
+                        if (et.id == idModif) {
+                            System.out.print("Nouveau nom : ");
+                            String nouveauNom = sc.nextLine();
+                            System.out.print("Nouvel age : ");
+                            int nouvelAge = sc.nextInt();
+                            et.nom = nouveauNom;
+                            et.age = nouvelAge;
+                            System.out.println("Étudiant modifié !");
+                            modifie = true;
+                            break;
+                        }
+                    }
+                    if (!modifie) {
+                        System.out.println("Étudiant non trouvé.");
+                    }
                     break;
                 case 0:
                     System.out.println("Au revoir !");
